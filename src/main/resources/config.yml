@@ -1,0 +1,3 @@
+# 如果没有安装整合包(modcheckc)，是否踢出玩家？
+# 默认false
+nomodkick: false

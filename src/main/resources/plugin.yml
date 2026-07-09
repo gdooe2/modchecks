@@ -1,0 +1,5 @@
+name: modchecks
+version: ${version}
+main: com.example.modchecks.ModChecksPlugin
+api-version: '1.21'
+description: 检测客户端是否安装了modcheckc模组
